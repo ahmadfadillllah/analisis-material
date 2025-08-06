@@ -7,8 +7,8 @@
     <meta name="author" content="PT. SIMS JAYA KALTIM" />
     <title>{{ $title }} - {{ config('app.name') }}</title>
     <!-- Favicon icon-->
-    <link rel="icon" href="{{ asset('dashboard/assets') }}/images/logo/favicon.png" type="image/x-icon" />
-    <link rel="shortcut icon" href="{{ asset('dashboard/assets') }}/images/logo/favicon.png" type="image/x-icon" />
+    <link rel="icon" href="{{ asset('dashboard/assets') }}/images/logo/logo.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="{{ asset('dashboard/assets') }}/images/logo/logo.png" type="image/x-icon" />
     <!-- Google font-->
     <link rel="preconnect" href="https://fonts.googleapis.com/" />
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />

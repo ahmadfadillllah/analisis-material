@@ -9,8 +9,8 @@
     </div>
     <div class="page-main-header col">
         <div class="header-left">
-            <a href="#"><img class="light-logo img-fluid" src="{{ asset('dashboard/assets') }}/images/logo/sims.png" alt="logo" width="150px"/>
-            <a href="#"><img class="light-logo img-fluid" src="{{ asset('dashboard/assets') }}/images/logo/logo2.png" alt="logo" width="150px"/>
+            @include('notification.index')
+            {{-- <a href="#"><img class="light-logo img-fluid" src="{{ asset('dashboard/assets') }}/images/logo/sims.png" alt="logo" width="150px"/> --}}
 
         </div>
         <div class="nav-right">

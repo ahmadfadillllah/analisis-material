@@ -10,10 +10,10 @@
     <meta name="keywords"
         content="admin template, Admiro admin template, best javascript admin, dashboard template, bootstrap admin template, responsive admin template, web app">
     <meta name="author" content="pixelstrap">
-    <title>Login - Focus Report</title>
+    <title>Login - {{ config('app.name') }}</title>
     <!-- Favicon icon-->
-    <link rel="icon" href="{{ asset('dashboard/assets') }}/images/logo/favicon.png" type="image/x-icon">
-    <link rel="shortcut icon" href="{{ asset('dashboard/assets') }}/images/logo/favicon.png" type="image/x-icon">
+    <link rel="icon" href="{{ asset('dashboard/assets') }}/images/logo/logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="{{ asset('dashboard/assets') }}/images/logo/logo.png" type="image/x-icon">
     <!-- Google font-->
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
@@ -50,16 +50,16 @@
             <div class="col-12 p-0">
                 <div class="login-card login-dark">
                     <div>
+                        @include('notification.alert')
                         <div class="login-main">
-                            <div><a class="logo" href="#"><img class="img-fluid for-dark" src="{{ asset('dashboard/assets') }}/images/logo/logo2.png" alt="logo" width="200px"></a>
-                        </div>
                             <form action="{{ route('login.post') }}" method="POST" class="theme-form">
                                 @csrf
-                                <h2 class="text-center">Masuk ke akun Anda</h2>
-                                <p class="text-center">Masukkan NRP dan kata sandi Anda untuk masuk.</p>
+                                <h2 class="text-center">{{ config('app.name') }}</h2>
+                                <p class="text-center">Masukkan Username dan kata sandi Anda untuk masuk.</p>
+
                                 <div class="form-group">
-                                    <label class="col-form-label" for="nik">Username/NRP</label>
-                                    <input class="form-control" type="text" required="" id="nik" name="nik" placeholder="0123S">
+                                    <label class="col-form-label" for="username">Username</label>
+                                    <input class="form-control" type="text" required="" id="username" name="username" placeholder="0123S">
                                 </div>
                                 <div class="form-group">
                                     <label class="col-form-label" for="password">Password</label>
@@ -71,7 +71,7 @@
                                 </div>
                                 <div class="form-group mb-0 checkbox-checked">
                                     <div class="form-check checkbox-solid-info">
-                                        <input class="form-check-input" id="solid6" type="checkbox">
+                                        <input class="form-check-input" id="solid6" type="checkbox" checked disabled>
                                         <label class="form-check-label" for="solid6">Ingat Saya!</label>
                                     </div>
                                     <div class="text-end mt-3">
@@ -79,7 +79,7 @@
                                     </div>
                                 </div>
                                 <br>
-                                <p class="text-center">Copyright © IT-FMS 2025 PT. SIMS JAYA KALTIM</p>
+                                <p class="text-center">Copyright © 2025 {{ config('app.name') }}</p>
                             </form>
                         </div>
                     </div>

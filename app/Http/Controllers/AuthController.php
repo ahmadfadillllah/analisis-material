@@ -15,11 +15,11 @@ class AuthController extends Controller
 
     public function login_post(Request $request)
     {
-        $credentials = $request->only('nik', 'password');
+        $credentials = $request->only('username', 'password');
 
         if (Auth::attempt($credentials, $request->has('remember'))) {
             if (Auth::user()->statusenabled == true) {
-                return redirect()->route('dashboard.index')->with('alert', 'Selamat Datang');
+                return redirect()->route('dashboard.index')->with('success', 'Selamat Datang');
             } else {
                 Auth::logout();
                 $request->session()->invalidate();
@@ -28,7 +28,7 @@ class AuthController extends Controller
             }
         }
 
-        return redirect()->back()->with('login', 'NIK atau password salah');
+        return redirect()->back()->with('login', 'Username atau password salah!');
     }
 
     public function logout(Request $request)

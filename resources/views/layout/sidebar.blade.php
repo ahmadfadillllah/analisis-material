@@ -32,31 +32,34 @@
                     <h6 class="f-w-600">Home</h6>
                 </a>
             </li>
-            <li class="sidebar-list"> <i class="fa-solid fa-thumbtack"></i><a class="sidebar-link"
-                    href="javascript:void(0)">
-                    <i class="fi fi-rr-ramp-loading"></i>
-                    <h6 class="f-w-600">Payload</h6>
+            <li class="sidebar-list"> <i class="fa-solid fa-thumbtack"></i>
+                <a class="sidebar-link"
+                    href="{{ route('reference.index') }}">
+                    <i class="fi fi-rr-document"></i>
+                    <h6 class="f-w-600">Reference</h6>
                 </a>
-                <ul class="sidebar-submenu">
-                    <li> <a href="{{ route('payload.ex.index') }}">Excavator</a></li>
-                </ul>
             </li>
-            <li class="sidebar-list"> <i class="fa-solid fa-thumbtack"></i><a class="sidebar-link"
-                    href="javascript:void(0)">
-                    <i class="fi fi-rr-sensor-alert"></i>
-                    <h6 class="f-w-600">Temuan SAP</h6>
+            <li class="sidebar-list"> <i class="fa-solid fa-thumbtack"></i>
+                <a class="sidebar-link"
+                    href="{{ route('analisisData.index') }}">
+                    <i class="fi fi-rr-chart-line-up"></i>
+                    <h6 class="f-w-600">Analisis Data</h6>
                 </a>
-                <ul class="sidebar-submenu">
-                    <li> <a href="{{ route('loadingPoint.index') }}">KLKH Loading Point</a></li>
-                    <li> <a href="{{ route('haulRoad.index') }}">KLKH Haul Road</a></li>
-                    <li> <a href="{{ route('disposal.index') }}">KLKH Disposal/Dumping Point</a></li>
-                    <li> <a href="{{ route('lumpur.index') }}">KLKH Dumping di Kolam Air/Lumpur</a></li>
-                    <li> <a href="{{ route('ogs.index') }}">KLKH OGS</a></li>
-                    <li> <a href="{{ route('batuBara.index') }}">KLKH Batu Bara</a></li>
-                    <li> <a href="{{ route('simpangEmpat.index') }}">KLKH Intersection (Simpang Empat)</a></li>
-                </ul>
             </li>
-
+            <li class="sidebar-list"> <i class="fa-solid fa-thumbtack"></i>
+                <a class="sidebar-link"
+                    href="{{ route('historyEntri.index') }}">
+                    <i class="fi fi-rr-time-past"></i>
+                    <h6 class="f-w-600">Histori Entri</h6>
+                </a>
+            </li>
+            <li class="sidebar-list"> <i class="fa-solid fa-thumbtack"></i>
+                <a class="sidebar-link"
+                    href="{{ route('logout') }}">
+                    <i class="fi fi-rr-exit"></i>
+                    <h6 class="f-w-600">Logout</h6>
+                </a>
+            </li>
         </ul>
     </div>
     <div class="right-arrow" id="right-arrow"><i data-feather="arrow-right"></i></div>

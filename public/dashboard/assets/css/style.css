@@ -791,7 +791,7 @@ progress {
   --bs-gutter-y: 0;
   display: flex;
   flex-wrap: wrap;
-  margin-top: calc(-1 * var(--bs-gutter-y));
+  /* margin-top: calc(-1 * var(--bs-gutter-y)); */
   margin-right: calc(-0.5 * var(--bs-gutter-x));
   margin-left: calc(-0.5 * var(--bs-gutter-x));
 }
@@ -1570,6 +1570,7 @@ progress {
   .col-xl-4 {
     flex: 0 0 auto;
     width: 33.33333333%;
+    padding-right: 20px;
   }
   .col-xl-5 {
     flex: 0 0 auto;
@@ -1578,6 +1579,7 @@ progress {
   .col-xl-6 {
     flex: 0 0 auto;
     width: 50%;
+    padding-right: 20px;
   }
   .col-xl-7 {
     flex: 0 0 auto;
@@ -4671,8 +4673,8 @@ textarea.form-control-lg {
   --bs-pagination-focus-bg: var(--bs-secondary-bg);
   --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
   --bs-pagination-active-color: #fff;
-  --bs-pagination-active-bg: #0d6efd;
-  --bs-pagination-active-border-color: #0d6efd;
+  --bs-pagination-active-bg: #001932;
+  --bs-pagination-active-border-color: #001932;
   --bs-pagination-disabled-color: var(--bs-secondary-color);
   --bs-pagination-disabled-bg: var(--bs-secondary-bg);
   --bs-pagination-disabled-border-color: var(--bs-border-color);
@@ -33761,7 +33763,7 @@ footer p .footer-icon {
 }
 
 .pagination .active .page-link {
-  color: var(--black) !important;
+  color: var(--white) !important;
 }
 
 /**=====================
